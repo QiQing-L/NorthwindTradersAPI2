@@ -22,7 +22,7 @@ public class CategoriesController {
 
     }
 
-    @RequestMapping(path = "/", method = RequestMethod.GET)
+    @RequestMapping(path = "/categories", method = RequestMethod.GET)
     public List<Category> getAllCategories(){
         return categories;
     }
