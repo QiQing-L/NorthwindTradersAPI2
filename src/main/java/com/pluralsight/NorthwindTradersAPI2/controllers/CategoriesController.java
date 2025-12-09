@@ -1,6 +1,8 @@
 package com.pluralsight.NorthwindTradersAPI2.controllers;
 
 import com.pluralsight.NorthwindTradersAPI2.models.Category;
+import com.pluralsight.NorthwindTradersAPI2.models.Product;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestMethod;
 import org.springframework.web.bind.annotation.RestController;
@@ -27,4 +29,13 @@ public class CategoriesController {
         return categories;
     }
 
+    @RequestMapping(path = "/categories/{categoryID}", method = RequestMethod.GET)
+    public Category getProductById(@PathVariable int categoryID){
+        for(Category category : categories){
+            if(category.getCategoryID() == categoryID){
+                return category;
+            }
+        }
+        return null;
+    }
 }
