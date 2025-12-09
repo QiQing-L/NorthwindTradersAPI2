@@ -15,7 +15,7 @@ public class ProductsController {
 
     private List<Product> products;
 
-    public ProductsController(List<Product> products) {
+    public ProductsController() {
         products = new ArrayList<>();
 
         products.add(new Product(1, "Jelly Fish", 2, 9.55 ));
